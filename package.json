@@ -1,0 +1,21 @@
+{
+  "name": "whatsapp-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp bot pake Baileys - fitur brat, sticker, tiktok downloader, play music, pinterest search, dll.",
+  "main": "botwa.js",
+  "scripts": {
+    "start": "node botwa.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "axios": "^1.7.9",
+    "canvas": "^2.11.2",
+    "dotenv": "^16.4.7",
+    "pino": "^9.5.0"
+  },
+  "author": "Ditzzdev",
+  "license": "MIT"
+}
