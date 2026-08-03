@@ -16,7 +16,7 @@ const { exec, execFile } = require("child_process");
 const fs = require("fs");
 const crypto = require("crypto");
 const axios = require("axios");
-const { createCanvas, loadImage } = require("canvas");
+const { createCanvas, loadImage } = require("@napi-rs/canvas");
 
 // Cache in-memory buat gambar emoji Twemoji biar gak download ulang tiap request
 const emojiImageCache = new Map();
