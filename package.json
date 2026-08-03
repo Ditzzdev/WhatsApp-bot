@@ -4,7 +4,8 @@
   "description": "WhatsApp bot pake Baileys - fitur brat, sticker, tiktok downloader, play music, pinterest search, dll.",
   "main": "botwa.js",
   "scripts": {
-    "start": "node botwa.js"
+    "start": "node botwa.js",
+    "postinstall": "bash setup.sh || true"
   },
   "engines": {
     "node": ">=18"
