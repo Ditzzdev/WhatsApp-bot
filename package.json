@@ -10,9 +10,9 @@
     "node": ">=18"
   },
   "dependencies": {
+    "@napi-rs/canvas": "^0.1.65",
     "@whiskeysockets/baileys": "^6.7.9",
     "axios": "^1.7.9",
-    "canvas": "^2.11.2",
     "dotenv": "^16.4.7",
     "pino": "^9.5.0"
   },
